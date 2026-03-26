@@ -1,0 +1,5 @@
+print(2+2)
+print("2"+"2")
+val1=int(input("Enter the first value: "))
+val2=int(input("Enter the second value: "))
+print(val1+val2)
